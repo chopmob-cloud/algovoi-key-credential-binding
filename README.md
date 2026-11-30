@@ -141,3 +141,11 @@ over the RFC 9421 Section 2.5 signing base with an RFC 9530 `Content-Digest`.
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-rfc9421-verifier`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier): the RFC 9421 verifier reference, in Python and TypeScript
+- [`algovoi-rfc9421-keyid`](https://github.com/chopmob-cloud/algovoi-rfc9421-keyid): the SSRF-guarded keyid resolver for did:key, did:web and HTTPS
+- [`algovoi-keyhygiene-conformance`](https://github.com/chopmob-cloud/algovoi-keyhygiene-conformance): the L0 key-hygiene and primality conformance battery
+<!-- related:end -->
